@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>외식 매장 운영 솔루션 — 의뢰받아 만드는 매장 앱</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<div class="bar">
+  <a class="back" href="index.html" aria-label="첫 페이지로 돌아가기">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>뒤로
+  </a>
+  <span class="title">외식 매장 운영 솔루션</span>
+</div>
+
+<!-- 무엇 -->
+<section class="sec cover">
+  <p class="eye">2026년 10월 ~ · 용역 프로젝트 · 진행 중</p>
+  <h1>매장이 손으로 잇던 일을<br>사진 찍기와 자동 수집으로</h1>
+  <p class="lead">외식 예약 플랫폼 회사의 의뢰로 만드는 매장 앱입니다. 매장이 <b>포스 · 예약 · 엑셀</b>을 손으로 맞추던 일을, 사진을 찍거나 자동으로 모아 처리합니다.</p>
+  <figure class="shot">
+    <img src="img/ops-home.jpg" alt="매장 앱 첫 화면: 번 돈과 쓴 돈">
+    <figcaption>첫 화면 — 번 돈 · 쓴 돈을 한눈에 (시험 서버, 가짜 자료)</figcaption>
+  </figure>
+</section>
+
+<!-- 시작 -->
+<section class="sec">
+  <p class="eye">어떻게 시작했나</p>
+  <h2>매장 인터뷰로<br>만들 것을 좁혔습니다</h2>
+  <div class="dia">
+    <div class="node">외식 매장 4곳 인터뷰<small>같은 표로 비교</small></div>
+    <div class="arrow"></div>
+    <div class="node soft">공통점: 매출 · 보고를 손으로 맞추고,<br>와인 재고가 가장 큰 불편</div>
+    <div class="arrow"></div>
+    <div class="row" style="--c:3">
+      <div class="node blue">와인 재고</div>
+      <div class="node blue">정산</div>
+      <div class="node blue">직원 근무</div>
+    </div>
+    <div class="arrow">다음</div>
+    <div class="node dim">식자재 관리 (기획 중)</div>
+  </div>
+  <p class="lead">의뢰한 회사와는 매주 한 번 만나 진행을 보고하고, 매장 의견과 함께 방향을 바꿔 왔습니다.</p>
+</section>
+
+<!-- 와인 재고 -->
+<section class="sec">
+  <p class="eye">와인 재고</p>
+  <h2>라벨을 찍으면<br>어떤 와인인지 찾아 줍니다</h2>
+  <p class="lead">처음엔 사진끼리 비교해 와인을 알아보게 했습니다. 실제 매장에서 비슷한 라벨을 못 가려 막히자, <b>사진 속 글자를 읽어 와인 목록과 맞추는 방식</b>으로 바꿨습니다. 못 찾으면 이름 · 초성으로 바로 등록합니다.</p>
+  <div class="scroller" aria-label="와인 재고 화면">
+    <figure><img src="img/ops-find.jpg" alt="사진 찍기 또는 이름으로 찾기 화면"><figcaption>사진 또는 이름으로</figcaption></figure>
+    <figure><img src="img/ops-match.jpg" alt="이 와인이 맞나요 확인 화면"><figcaption>「이 와인이 맞나요?」</figcaption></figure>
+  </div>
+  <p class="hint">옆으로 넘겨 보세요 · 시험 서버 화면</p>
+  <div class="nums">
+    <div class="num"><b>7만 1,688종</b><span>공개 자료로 만든 국내 수입 와인 목록</span></div>
+    <div class="num"><b>8 / 8</b><span>실제 매장 라벨 사진 글자 읽기 (평균 4.3초)</span></div>
+  </div>
+</section>
+
+<!-- 정산 -->
+<section class="sec">
+  <p class="eye">정산</p>
+  <h2>포스에 연결하지 않고<br>번 돈 · 쓴 돈을 모읍니다</h2>
+  <div class="dia">
+    <div class="dia-t">번 돈 — 포스 종류마다 받는 길</div>
+    <div class="row" style="--c:3">
+      <div class="node">영수증 출력<small>매일 아침 자동 수집</small></div>
+      <div class="node">마감 정산서</div>
+      <div class="node">매출 파일</div>
+    </div>
+  </div>
+  <p class="lead">쓴 돈은 <b>거래처 명세서를 찍기만</b> 하면 됩니다. 읽기 · 분류 · 합계 확인은 뒤에서 하고, 와인 입고 때 찍은 명세서가 그대로 쓴 돈 증빙이 됩니다.</p>
+  <div class="scroller" aria-label="명세서 입고 화면">
+    <figure><img src="img/ops-invoice.jpg" alt="명세서에서 읽은 내용 화면" loading="lazy"><figcaption>명세서에서 읽은 내용</figcaption></figure>
+    <figure><img src="img/ops-check.jpg" alt="명세서대로 왔는지 확인 화면" loading="lazy"><figcaption>온 병만 확인</figcaption></figure>
+  </div>
+  <p class="hint">옆으로 넘겨 보세요 · 시험 서버 화면</p>
+  <div class="nums">
+    <div class="num"><b>39 / 40</b><span>실제 명세서 숫자 읽기 · 틀린 1줄은 합계 확인이 잡음</span></div>
+    <div class="num"><b>원 단위 일치</b><span>모은 영수증 합계와 매장 마감 정산서</span></div>
+  </div>
+</section>
+
+<!-- 직원 -->
+<section class="sec">
+  <p class="eye">직원 근무</p>
+  <h2>써 보지 않는 기능은<br>바로 다시 물었습니다</h2>
+  <figure class="shot">
+    <img src="img/ops-work.jpg" alt="직원 근무 신청 화면" loading="lazy">
+    <figcaption>근무 신청 — 먼저 신청한 순서로 (시험 서버)</figcaption>
+  </figure>
+  <div class="dia">
+    <div class="node">「수강 신청처럼」 근무 신청을 만들어 작게 열어 봄</div>
+    <div class="arrow"></div>
+    <div class="node soft">운영 기록을 보니 4곳 모두 신청 0</div>
+    <div class="arrow">다시 인터뷰</div>
+    <div class="node">매장 유형이 둘: 직접 근무표를 짜는 곳 / 고정 근무에 휴무만 신청하는 곳</div>
+    <div class="arrow"></div>
+    <div class="node blue">출퇴근 기록 · 휴무 신청으로 바꾸는 중</div>
+  </div>
+</section>
+
+<!-- 지금 -->
+<section class="sec">
+  <p class="eye">지금</p>
+  <h2>실제 매장 네 곳이<br>매일 쓰고 있습니다</h2>
+  <div class="dia">
+    <div class="node">10월 · 인터뷰 · 해외 서비스 조사</div>
+    <div class="arrow"></div>
+    <div class="node">시제품 → 내부 리허설 다섯 번</div>
+    <div class="arrow"></div>
+    <div class="node blue">11월 말 · 한 외식 회사의 네 지점 실제 사용 시작</div>
+    <div class="arrow"></div>
+    <div class="node dim">12월 30일 · 의뢰사와 계속 여부 판정</div>
+  </div>
+  <div class="nums">
+    <div class="num"><b>같은 날</b><span>현장 의견 6가지 모두 반영</span></div>
+    <div class="num"><b>7분</b><span>실제 서비스 장애 복구</span></div>
+  </div>
+  <p class="lead">이 일을 하며 <b>매장 포스에는 연결할 길이 거의 없다</b>는 것을 확인했습니다. 내년에 도전하는 퍼피는 여기서 출발했습니다.</p>
+  <p class="src">화면 Next.js · 서버 함수 · 사진 글자 읽기 Claude · 아마존 서버</p>
+  <a class="more soft" href="index.html" style="margin-top:28px">첫 페이지로</a>
+</section>
+
+<footer>방성민 · 플라이휠 · 2026년 12월</footer>
+</div>
+</body>
+</html>
